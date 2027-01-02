@@ -1,21 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://buzztheory.in/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://buzztheory.in/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/branding-creative</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/corporate-events</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/digital-marketing</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/industries</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/influencer-marketing</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations-delhi</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations-ghaziabad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations-greater-noida</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations-gurugram</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations-india</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/locations-noida</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/public-relations</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/services</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://buzztheory.in/social-media-marketing</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://buzztheory.in/</loc></url>
+<url><loc>https://buzztheory.in/about.html</loc></url>
+<url><loc>https://buzztheory.in/branding.html</loc></url>
+<url><loc>https://buzztheory.in/clients.html</loc></url>
+<url><loc>https://buzztheory.in/contact.html</loc></url>
+<url><loc>https://buzztheory.in/digital-marketing.html</loc></url>
+<url><loc>https://buzztheory.in/events.html</loc></url>
+<url><loc>https://buzztheory.in/faq.html</loc></url>
+<url><loc>https://buzztheory.in/india-wide.html</loc></url>
+<url><loc>https://buzztheory.in/industries.html</loc></url>
+<url><loc>https://buzztheory.in/influencer-marketing.html</loc></url>
+<url><loc>https://buzztheory.in/insights.html</loc></url>
+<url><loc>https://buzztheory.in/locations-delhi.html</loc></url>
+<url><loc>https://buzztheory.in/locations-ghaziabad.html</loc></url>
+<url><loc>https://buzztheory.in/locations-greater-noida.html</loc></url>
+<url><loc>https://buzztheory.in/locations-gurugram.html</loc></url>
+<url><loc>https://buzztheory.in/locations-india.html</loc></url>
+<url><loc>https://buzztheory.in/locations-noida.html</loc></url>
+<url><loc>https://buzztheory.in/locations.html</loc></url>
+<url><loc>https://buzztheory.in/packages.html</loc></url>
+<url><loc>https://buzztheory.in/privacy.html</loc></url>
+<url><loc>https://buzztheory.in/public-relations.html</loc></url>
+<url><loc>https://buzztheory.in/resources.html</loc></url>
+<url><loc>https://buzztheory.in/services.html</loc></url>
+<url><loc>https://buzztheory.in/social-media.html</loc></url>
+<url><loc>https://buzztheory.in/tools.html</loc></url>
+<url><loc>https://buzztheory.in/work.html</loc></url>
 </urlset>
